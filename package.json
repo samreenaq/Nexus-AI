@@ -1,0 +1,8 @@
+{
+  "name": "nexus-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo 'No build required' && exit 0"
+  },
+  "dependencies": {}
+}
